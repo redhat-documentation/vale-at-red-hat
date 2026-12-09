@@ -1,0 +1,19 @@
+# Adapted from ammil-industries/vale-signs-of-ai-writing (CC BY-SA 4.0).
+# See docs/modules/ai-language-style-for-vale.adoc.
+# Instruction to the reader about how to feel about the material.
+# Wikipedia files "important to note" disclaimers under "Hedging disclaimers"
+# (WP:DIDACTIC) and dates them to older models. They remain filler in
+# technical documentation, so the rule stays. The page examples use the
+# contracted form ("it's important to note"), so the rule matches both forms.
+extends: existence
+message: "Avoid a prescriptive aside ('%s'). State the technical fact directly."
+level: warning
+ignorecase: true
+link: https://en.wikipedia.org/wiki/WP:DIDACTIC
+tokens:
+  - 'it(?: is|[''’]s) (?:important|crucial|essential|vital|critical|necessary) to (?:note|mention|point out|emphasize|highlight|understand|recognize|remember|consider|examine|acknowledge)'
+  - one (?:must|should) (?:consider|note|remember|recognize)
+  - we (?:must|should) (?:acknowledge|recognize|remember|consider)
+  - it goes without saying
+  - needless to say
+  - as you might expect

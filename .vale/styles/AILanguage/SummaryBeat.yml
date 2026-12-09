@@ -1,0 +1,18 @@
+# Wikipedia files concluding summaries under "Historical indicators"
+# (WP:CONCLUSION). They remain filler in technical documentation.
+# `in summary` is not listed because Red Hat documentation uses it to
+# introduce real summaries, for example "In summary, the report lists the
+# detected vulnerabilities".
+extends: existence
+message: "Avoid a formulaic summary beat ('%s'). End with the last technical point."
+level: warning
+link: https://en.wikipedia.org/wiki/WP:CONCLUSION
+ignorecase: true
+tokens:
+  - in conclusion
+  - 'to sum(?: it)? up'
+  - all in all
+  - at the end of the day
+  - the bottom line
+  - the (?:key )?takeaway (?:here )?is
+  - 'that[''’]s (?:the|what) (?:whole )?point'

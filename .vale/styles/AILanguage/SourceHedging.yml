@@ -1,0 +1,22 @@
+# Wikipedia "Hedging disclaimers about source availability and recommended
+# usage" (WP:AIDISCLAIMER), 2024-2025 and mid-2026 patterns.
+# `not publicly available` is not listed because documentation uses it for
+# real access restrictions, for example "The image is not publicly available".
+# `based on available information` is flagged only as an introductory phrase
+# followed by a comma. Documentation uses it literally mid-sentence, for
+# example "approximations that are based on available information".
+# `nonword: true` lets that token end in a comma, so each token carries its
+# own `\b` boundaries.
+# `should be treated as ... rather than` is not listed because documentation
+# uses it for real handling instructions.
+extends: existence
+message: "Avoid a disclaimer about source availability ('%s'). Cite the source, or state only what the documentation supports."
+level: warning
+link: https://en.wikipedia.org/wiki/WP:AIDISCLAIMER
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:not|\w+n[''’]t) (?:widely|extensively) (?:documented|disclosed)\b'
+  - '\bbased on (?:the )?available information,'
+  - '\bin the (?:provided|available) (?:sources|search results)\b'
+  - '\bdoes(?:n[''’]t| not) (?:by itself |on its own )?establish (?:that|whether)\b'

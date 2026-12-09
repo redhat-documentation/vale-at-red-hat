@@ -1,0 +1,7 @@
+The tuning parameters affect latency. For details, see the performance guide.
+The operator supports three update channels.
+The image is not publicly available.
+The check does not establish a connection to the registry.
+Treat the token as a secret.
+The installer uses the available information from the inventory file.
+The `PHASE` and conditions values are approximations that are based on available information.

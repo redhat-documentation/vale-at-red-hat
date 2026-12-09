@@ -1,0 +1,23 @@
+//vale-fixture
+It is not just fast, but also cheap to run.
+
+//vale-fixture
+This isn't about speed; it's about trust.
+
+//vale-fixture
+The feature is more than just a shortcut; it is a new way to work.
+
+//vale-fixture
+The issue isn't just the timeout; it's the retry policy.
+
+//vale-fixture
+The change doesn't just reduce latency -- it removes a network hop.
+
+//vale-fixture
+The update isn't just a patch, it changes the API.
+
+//vale-fixture
+The release is not just 4.18.2, but also includes the 4.18.3 fixes.
+
+//vale-fixture
+This feature is not just a faster scheduler that handles node affinity, taints, tolerations, and topology spread constraints for every workload, but also a new API.

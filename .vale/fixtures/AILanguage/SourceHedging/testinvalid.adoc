@@ -1,0 +1,11 @@
+//vale-fixture
+Although the tuning parameters aren't widely documented, they likely affect latency.
+
+//vale-fixture
+Based on available information, the operator supports three update channels.
+
+//vale-fixture
+The default timeout is not specified in the provided sources.
+
+//vale-fixture
+The benchmark does not by itself establish that the cluster can handle production load.

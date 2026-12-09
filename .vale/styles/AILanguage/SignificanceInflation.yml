@@ -1,0 +1,19 @@
+# Wikipedia "Undue emphasis on significance, legacy, and broader trends"
+# (WP:AILEGACY) and "Claims that a topic has influenced discussions about
+# related topics". Only phrases with no literal technical sense are listed.
+# `serves as`, `stands as`, `marks`, and `focal point` are not listed because
+# technical content uses them literally.
+extends: existence
+message: "Avoid an inflated significance claim ('%s'). State the specific fact or consequence."
+level: warning
+link: https://en.wikipedia.org/wiki/WP:AILEGACY
+ignorecase: true
+tokens:
+  - (?:is|stands as|serves as) a testament to
+  - indelible mark
+  - evolving landscape
+  - pivotal (?:role|moment)
+  - set(?:s|ting)? the stage for
+  - key turning point
+  - reflects? (?:a |the )?broader
+  - (?:has|have) shaped (?:the )?(?:conversations?|discussions?|debates?) (?:about|around|on)

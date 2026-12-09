@@ -1,0 +1,6 @@
+The operator manages cluster upgrades.
+The scheduler places workloads on nodes with available capacity.
+The gateway serves as the entry point for external traffic.
+The command marks the node as unschedulable.
+The status field reflects the current state of the pod.
+The bastion host is the focal point for administrative access.

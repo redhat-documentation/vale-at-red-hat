@@ -1,0 +1,11 @@
+//vale-fixture
+The release is a testament to the strength of the community.
+
+//vale-fixture
+The operator plays a pivotal role in cluster upgrades.
+
+//vale-fixture
+Edge computing continues to grow in an evolving landscape of hybrid cloud.
+
+//vale-fixture
+The new scheduler reflects broader trends in workload placement.

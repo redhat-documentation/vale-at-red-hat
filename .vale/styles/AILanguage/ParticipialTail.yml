@@ -1,0 +1,16 @@
+# Wikipedia calls this "superficial analysis": a fact, then a comma, then an
+# -ing clause that gestures at significance without adding information.
+# `signaling` is not listed because telco documentation uses it as a noun and
+# as a literal verb, for example "OAM, signaling, and storage traffic".
+# `marking` is not listed because Kubernetes documentation uses it literally,
+# for example "cordons the node, marking it as unschedulable".
+# `ensuring`, `reflecting`, `enhancing`, and `contributing to` are on the
+# Wikipedia list but are not listed here because technical content uses them
+# for literal behavior, for example ", ensuring that the pod restarts".
+extends: existence
+message: "Avoid a hollow '-ing' significance clause ('%s'). Delete it or state the specific consequence."
+level: warning
+link: https://en.wikipedia.org/wiki/WP:SUPERFICIAL
+ignorecase: true
+raw:
+  - ',\s*(?:highlighting|underscoring|underlining|showcasing|emphasizing|cementing|solidifying|symbolizing|fostering|cultivating|paving the way|further (?:solidifying|cementing))\b'
